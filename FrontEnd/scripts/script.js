@@ -4,4 +4,32 @@
 const reponse = await fetch("http://localhost:5678/api/works");
 const travaux = await reponse.json();
 
-console.log(travaux);
+console.log(travaux)
+
+//cree la gallerie 
+const galerie = document.querySelector(".gallery");
+console.log(galerie);
+
+const travail = travaux[0];
+console.log(travail);
+
+const figureElement = document.createElement("figure");
+console.log(figureElement);
+
+const imgElement = document.createElement("img");
+console.log(imgElement);
+
+imgElement.src = travail.imageUrl;
+console.log(travail.imageUrl);
+
+imgElement.alt = travail.title;
+console.log(travail.title);
+
+const figcaptionElement = document.createElement("figcaption");
+figcaptionElement.textContent = travail.title;
+console.log(figcaptionElement);
+
+//Inserez dans le HTML 
+galerie.appendChild(figureElement);
+figureElement.appendChild(imgElement);
+figureElement.appendChild(figcaptionElement);

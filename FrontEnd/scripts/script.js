@@ -42,6 +42,7 @@ const btnFiltres = document.querySelector(".filtres");
 const boutonTous = document.createElement("button");
 boutonTous.textContent = "Tous";
 boutonTous.classList.add("btn-filtre");
+boutonTous.classList.add("btn-filtre--actif");
 btnFiltres.appendChild(boutonTous); 
 
 for (let i = 0; i < categories.length; i++) {

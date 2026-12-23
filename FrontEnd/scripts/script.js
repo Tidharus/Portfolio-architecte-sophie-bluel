@@ -28,3 +28,30 @@ for (let i = 0; i < travaux.length; i++) {
   figureElement.appendChild(figcaptionElement);
 
 }
+
+//Récupérations de la catégorie des bouttons dans l'API
+const reponseCategories = await fetch("http://localhost:5678/api/categories");
+const categories = await reponseCategories.json();
+
+console.log(reponseCategories);
+console.log(categories);
+
+//Création des éléments buttons HTML class="filtres"
+const btnFiltres = document.querySelector(".filtres");
+
+const boutonTous = document.createElement("button");
+boutonTous.textContent = "Tous";
+boutonTous.classList.add("btn-filtre");
+btnFiltres.appendChild(boutonTous); 
+
+for (let i = 0; i < categories.length; i++) {
+  const categorie = categories[i];
+  const elementBouton = document.createElement("button");
+  elementBouton.textContent = categorie.name;
+  elementBouton.classList.add("btn-filtre");
+  btnFiltres.appendChild(elementBouton);
+  
+}
+
+console.log(btnFiltres);
+

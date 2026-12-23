@@ -6,39 +6,11 @@ const travaux = await reponse.json();
 
 console.log(travaux)
 
-//cree la gallerie 
-// const galerie = document.querySelector(".gallery");
-// console.log(galerie);
-
-// // const travail = travaux[0];
-// const travail = travaux;
-// console.log(travail);
-
-// const figureElement = document.createElement("figure");
-// console.log(figureElement);
-
-// const imgElement = document.createElement("img");
-// console.log(imgElement);
-
-// imgElement.src = travail.imageUrl;
-// console.log(travail.imageUrl);
-
-// imgElement.alt = travail.title;
-// console.log(travail.title);
-
-// const figcaptionElement = document.createElement("figcaption");
-// figcaptionElement.textContent = travail.title;
-// console.log(figcaptionElement);
-
-// //Inserez dans le HTML 
-// galerie.appendChild(figureElement);
-// figureElement.appendChild(imgElement);
-// figureElement.appendChild(figcaptionElement);
-
+//Création des éléments figures des images travaux
 const galerie = document.querySelector(".gallery");
 
 
-//boucle for
+//boucle "for" insertion dans le HTML figures des images travaux
 
 for (let i = 0; i < travaux.length; i++) {
 

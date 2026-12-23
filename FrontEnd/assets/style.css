@@ -186,3 +186,37 @@ footer nav ul {
 	margin: 2em
 }
 
+/* BOUTONS FILTRES */
+.filtres {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+	margin-bottom: 50px;
+
+
+}
+
+.btn-filtre {
+	font-family: Syne;
+	font-weight: 700;
+	font-size: 16px;
+	color: #1d6154;
+	background-color: transparent;
+	border: 1px solid  #1d6154;
+	border-radius: 60px;
+	padding: 9px 20px;
+	cursor: pointer;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+/* retenir : « Quoi, Combien, Comment, Quand » */
+/* transition-property: background-color, color;    QUOI animer */
+/*transition-duration: 0.3s;                       COMBIEN de temps */
+/*transition-timing-function: ease;               /COMMENT (le rythme) */
+/*transition-delay: 0s;     */
+
+.btn-filtre:hover,
+.btn-filtre:focus-visible,
+.btn-filtre--actif {
+	color: white;
+	background-color: #1d6154;
+}

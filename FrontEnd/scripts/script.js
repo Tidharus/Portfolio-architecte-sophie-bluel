@@ -105,16 +105,7 @@ boutonTous.addEventListener("click", function(){
  
 });
 
-//ENLEVER apres creation du JS pour changer la couleur des bouttons 
-//faire que tous les boutons change de couleur 
-//il me faut enlever a tous les boutons et ajouter au clic 
 
-// const tousLesBoutons = document.querySelectorAll(".btn-filtre");
-
-// console.log(tousLesBoutons);
-// for (const bouton of tousLesBoutons) {
-//   bouton.classList.remove("btn-filtre--actif");
-// }
 
 
 
